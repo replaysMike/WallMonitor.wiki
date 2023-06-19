@@ -19,22 +19,58 @@ The purpose of the Agent is to expose inaccessible data such as hardware informa
 
 # Installation
 
+Installation methods will depend on your choice of operating system for each of the 3 components. Before running, each of the applications will require configuration after installing.
+
 ## Desktop installation
 
-Choose the appropriate download for your operating system. 
+>### Windows
+>For Windows, select the [Desktop installation](https://github.com/replaysMike/SystemMonitor) exe and run it on the computer you wish to use for display purposes.
+>
+>### Unix/OSX
+>For Unix and OSX systems, you can install using apt or brew.
+>
+>Installing with apt
+>```bash
+>sudo apt-get install systemmonitor-desktop
+>```
+>
+>Installing with brew
+>```bash
+>sudo brew install systemmonitor-desktop
+>```
 
-### Windows
-For Windows, select the [Desktop installation](https://github.com/replaysMike/SystemMonitor) exe and run it on the computer you wish to use for display purposes.
+## Monitoring Service installation
 
-### Unix/OSX
-For Unix and OSX systems, you can install using apt or brew.
+>### Windows
+>For Windows, select the [Monitoring Service installation](https://github.com/replaysMike/SystemMonitor) exe and run it on the computer(s) you will use for monitoring servers/services.
+>
+>### Unix/OSX
+>For Unix and OSX systems, you can install using apt or brew.
+>
+>Installing with apt
+>```bash
+>sudo apt-get install systemmonitor-monitoringservice
+>```
+>
+>Installing with brew
+>```bash
+>sudo brew install systemmonitor-monitoringservice
+>```
 
-Installing with apt
-```
-sudo apt-get install systemmonitor-desktop
-```
+## Agent installation
 
-Installing with brew
-```
-sudo brew install systemmonitor-desktop
-```
+>### Windows
+>For Windows, select the [Agent installation](https://github.com/replaysMike/SystemMonitor) exe and run it on the computer you need to expose information on.
+>
+>### Unix/OSX
+>For Unix and OSX systems, you can install using apt or brew.
+>
+>Installing with apt
+>```bash
+>sudo apt-get install systemmonitor-agent
+>```
+>
+>Installing with brew
+>```bash
+>sudo brew install systemmonitor-agent
+>```
