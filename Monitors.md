@@ -130,3 +130,87 @@ This page lists all of the monitors currently available. Each monitor requires i
 >#### Body
 >`[string]` HTML Body to include in the request. (optional)
 >
+
+
+
+
+## NzbGet
+>
+>Description: Monitors NzbGet server state.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Url": "",
+>  "Port": 32400,
+>  "Username": "",
+>  "Password": "",
+>  "UserAgent": "",
+>  "Headers": [""]
+>  "Body": ""
+>}
+>```
+>
+>#### Url
+>`[string]` The url of the NzbGet server, if different from parent service. (optional)
+>
+>#### Port
+>`[int]` The port number of the NzbGet server. (optional) _Default: 6789_
+>
+>#### Username
+>`[string]` Admin access username (if enabled). (optional)
+>
+>#### Password
+>`[string]` Admin access password (if enabled). (optional)
+>
+>#### UserAgent
+>`[string]` UserAgent to use for request. (optional)
+>
+>#### Headers
+>`[object]` Additional headers to include. (optional)
+>
+>#### Body
+>`[string]` HTML Body to include in the request. (optional)
+>
+
+
+
+## IpCamera
+>
+>Description: Monitors an IpCamera stream state.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Uri": "",
+>  "Port": 554,
+>  "Protocol": "Rtsp",
+>  "Username": "",
+>  "Password": "",
+>  "UserAgent": "",
+>}
+>```
+>
+>#### Uri
+>`[string]` The uri of the IP Camera server, if different from parent service. (optional)
+>
+>#### Port
+>`[int]` The port number of the ip camera. Different protocols will have different port numbers. Rtsp=554, Sip=5060, Mqtt=1883 or 8883 (optional) _Default: 554_
+>
+>#### Protocol
+>`[string]` The protocol to use. Valid values: Rtsp, Sip, Mqtt
+>
+>#### Username
+>`[string]` Access username (if enabled). (optional)
+>
+>#### Password
+>`[string]` Access password (if enabled). (optional)
+>
+>#### UserAgent
+>`[string]` UserAgent to use for request. (optional)
+>
+
+
+
