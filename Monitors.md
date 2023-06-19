@@ -249,3 +249,24 @@ This page lists all of the monitors currently available. Each monitor requires i
 >#### AllowNameMismatch
 >`[bool]` True to allow certificate name mismatch.
 >
+
+
+
+
+## Icmp
+>
+>Description: Monitors ICMP echo response time and availability.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "MatchType": "Value < 1000",
+>}
+>```
+>#### MatchType
+>`[string]` The evaluation expression to indicate success. (optional) See [MatchType](https://github.com/replaysMike/SystemMonitor/wiki/MatchType)
+>
+>
+>MatchType Variables: _Value_
+>
