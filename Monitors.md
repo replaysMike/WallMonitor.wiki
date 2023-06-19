@@ -3,7 +3,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 # All Monitors
 
 
->## TcpPort
+## TcpPort
 >
 >Description: Monitors that a specified TCP port is open.
 >
@@ -20,10 +20,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >
 
 
-***
-
-
->## Smtp
+## Smtp
 >
 >Description: Monitors SMTP service response and accessibility.
 >
@@ -55,11 +52,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[bool]` True to use TLS. (optional) _Default: false_
 >
 
-
-***
-
-
->## Process
+## Process
 >
 >Description: Monitors existence of a running process executable.
 >
