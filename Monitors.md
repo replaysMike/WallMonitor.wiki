@@ -2,8 +2,9 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 # All Monitors
 
+## Protocol Monitors
 
-## TcpPort
+### TcpPort
 >
 >Category: Protocol
 >
@@ -21,8 +22,9 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[int]` The port number to monitor.
 >
 
+## Application Monitors
 
-## Smtp
+### Smtp
 >
 >Category: Application
 >
@@ -58,7 +60,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[bool]` True to use TLS. (optional) _Default: false_
 >
 
-## Process
+### Process
 >
 >Category: Application
 >
@@ -83,7 +85,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >
 
 
-## Pop3
+### Pop3
 >
 >Description: Monitors POP3 service response and accessibility.
 >
@@ -108,7 +110,8 @@ This page lists all of the monitors currently available. Each monitor requires i
 >
 
 
-## Plex
+
+### Plex
 >
 >Category: Application
 >
@@ -142,7 +145,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## NzbGet
+### NzbGet
 >
 >Category: Application
 >
@@ -186,7 +189,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## IpCamera
+### IpCamera
 >
 >Description: Monitors an IpCamera stream state.
 >
@@ -224,7 +227,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## Imap
+### Imap
 >
 >Category: Application
 >
@@ -265,7 +268,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## Icmp
+### Icmp
 >
 >Description: Monitors ICMP echo response time and availability.
 >
@@ -285,7 +288,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## Https
+### Https
 >
 >Category: Application
 >
@@ -348,7 +351,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## Http
+### Http
 >
 >Category: Application
 >
@@ -399,7 +402,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## Dns
+### Dns
 >
 >Category: Application
 >
@@ -433,7 +436,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## Dlna
+### Dlna
 >
 >Category: Application
 >
@@ -472,7 +475,9 @@ This page lists all of the monitors currently available. Each monitor requires i
 >
 
 
-## SqlServer
+## Database Monitors
+
+### SqlServer
 >
 >Category: Databases
 >
@@ -502,7 +507,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## MySqlServer
+### MySqlServer
 >
 >Category: Databases
 >
@@ -532,7 +537,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## PostgresqlServer
+### PostgresqlServer
 >
 >Category: Databases
 >
@@ -562,7 +567,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## OracleServer
+### OracleServer
 >
 >Category: Databases
 >
@@ -592,7 +597,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## RedisServer
+### RedisServer
 >
 >Category: Databases
 >
@@ -611,6 +616,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >
 
 
+## Windows-only Monitors
 
 ## PerformanceCounter
 >
@@ -654,7 +660,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## WindowsCpu
+### WindowsCpu
 >
 >Category: Windows
 >
@@ -692,7 +698,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## WindowsService
+### WindowsService
 >
 >Category: Windows
 >
@@ -724,7 +730,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
-## Wmi
+### Wmi
 >
 >Category: Windows
 >
@@ -769,9 +775,9 @@ This page lists all of the monitors currently available. Each monitor requires i
 >
 
 
+## Special Monitors
 
-
-## Agent
+### Agent
 >
 >Category: Special
 >
