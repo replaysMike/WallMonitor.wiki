@@ -589,3 +589,161 @@ This page lists all of the monitors currently available. Each monitor requires i
 >#### Endpoint
 >`[string]` The full endpoint address of the server.
 >
+
+
+
+## PerformanceCounter
+>
+>Category: Windows
+>
+>Description: Monitors performance counter value.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Category": "Processor",
+>  "Counter": "% Processor Time",
+>  "Instance": "_Total",
+>  "Range": "_Total",
+>  "Scale": 1.0,
+>  "MatchType": "Value < 90",
+>}
+>```
+>
+>#### Category
+>`[string]` The performance counter category name. _Default: "Processor"_
+>
+>#### Counter
+>`[string]` The performance counter name. _Default: "% Processor Time"_
+>
+>#### Instance
+>`[string]` The performance counter Instance name. (optional) _Default: "_Total"_
+>
+>#### Range
+>`[string]` Indicate the expected range of values of the counter. For example, a percentage could have a range of 0-100.0. (optional)
+>
+>#### Scale
+>`[double]` A value that can be used to scale the value measured by the counter. _Default: 1.0_
+>
+>#### MatchType
+>`[string]` The evaluation expression to indicate success. (optional) See [MatchType](https://github.com/replaysMike/SystemMonitor/wiki/MatchType)
+>
+>MatchType Variables: _Value_
+>
+
+
+
+## WindowsCpu
+>
+>Category: Windows
+>
+>Description: Monitors CPU usage on Windows only. It is preferred to alternatively use an Agent monitor with a CPU instrument for multi-platform support.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Username": "",
+>  "Password": "",
+>  "Domain": "",
+>  "SampleMode": "Average",
+>  "MatchType": "Value < 0.8",
+>}
+>```
+>
+>#### Username
+>`[string]` The username to access the WMI performance data.
+>
+>#### Password
+>`[string]` The password to access the WMI performance data.
+>
+>#### Domain
+>`[string]` The Windows domain to access the WMI performance data.
+>
+>#### SampleMode
+>`[string]` The sample mode to use. Valid values: "Average", "SingleCore"
+>
+>#### MatchType
+>`[string]` The evaluation expression to indicate success. (optional) See [MatchType](https://github.com/replaysMike/SystemMonitor/wiki/MatchType)
+>
+>MatchType Variables: _Value_
+>
+
+
+
+## WindowsService
+>
+>Category: Windows
+>
+>Description: Monitors service state on Windows only. It is preferred to alternatively use an Agent monitor with a Process Instrument for multi-platform support.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Service": "W3SVC",
+>  "Username": "",
+>  "Password": "",
+>  "Domain": ""
+>}
+>```
+>
+>#### Service
+>`[string]` The name of the service.
+>
+>#### Username
+>`[string]` The username to access the service controller.
+>
+>#### Password
+>`[string]` The password to access the service controller.
+>
+>#### Domain
+>`[string]` The Windows domain to access the service controller.
+>
+
+
+
+## Wmi
+>
+>Category: Windows
+>
+>Description: Monitors WMI (Windows Management Instrumentation) query response.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Query": "SELECT * FROM Win32_PerfFormattedData_PerfOS_Processor",
+>  "Username": "",
+>  "Password": "",
+>  "Domain": "",
+>  "Scale": 1.0,
+>  "Units": "Value",
+>  "MatchType": "Value < 90",
+>}
+>```
+>
+>#### Query
+>`[string]` The performance counter category name. _Default: "Processor"_
+>
+>#### Username
+>`[string]` The username to access the WMI performance data.
+>
+>#### Password
+>`[string]` The password to access the WMI performance data.
+>
+>#### Domain
+>`[string]` The Windows domain to access the WMI performance data.
+>
+>#### Scale
+>`[double]` A value that can be used to scale the value measured by the counter. _Default: 1.0_
+>
+>#### Units
+>`[string]` The units in which to display the value in the UI. Valid values: "Auto", "Value", "Time", "Bytes", "Kb", "Mb", "Gb", "Tb", "Pb"
+>
+>#### MatchType
+>`[string]` The evaluation expression to indicate success. (optional) See [MatchType](https://github.com/replaysMike/SystemMonitor/wiki/MatchType)
+>
+>MatchType Variables: _Value_, _Count_
+>
