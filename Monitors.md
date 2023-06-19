@@ -270,3 +270,64 @@ This page lists all of the monitors currently available. Each monitor requires i
 >
 >MatchType Variables: _Value_
 >
+
+
+
+## Https
+>
+>Description: Monitors HTTPS service response and certificate status.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Url": "",
+>  "Port": 443,
+>  "ResolveUrl": false,
+>  "Method": "GET",
+>  "UserAgent": "",
+>  "Headers": [""]
+>  "Body": ""
+>  "AllowAnyCertificate": true,
+>  "AllowNameMismatch": true,
+>  "Protocol": "Tls12",
+>  "MatchType": "HttpResponseCode >= 200 AND HttpResponseCode < 400",
+>}
+>```
+>
+>#### Url
+>`[string]` The url and path of the server, if different from parent service. (optional)
+>
+>#### Port
+>`[int]` The port number of the https server. (optional) _Default: 443_
+>
+>#### ResolveUrl
+>`[bool]` True to force resolving of the Url to an Ip Address. (optional)
+>
+>#### Method
+>`[string]` The HTTP method to use for the request. (optional) _Default: "GET"_
+>
+>#### UserAgent
+>`[string]` UserAgent to use for request. (optional)
+>
+>#### Headers
+>`[object]` Additional headers to include. (optional)
+>
+>#### Body
+>`[string]` HTML Body to include in the request. (optional)
+>
+>#### Protocol
+>`[string]` The Ssl protocol to use. Valid values: None, Tls11, Tls12, Tls13
+>
+>#### AllowAnyCertificate
+>`[bool]` True to allow any certificate, ignoring SSL certificate errors (overriding AllowNameMismatch).
+>
+>#### AllowNameMismatch
+>`[bool]` True to allow certificate name mismatch.
+>
+>#### MatchType
+>`[string]` The evaluation expression to indicate success. (optional) See [MatchType](https://github.com/replaysMike/SystemMonitor/wiki/MatchType)
+>
+>
+>MatchType Variables: _HttpResponseCode_, _ResponseTime_
+>
