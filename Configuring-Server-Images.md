@@ -2,7 +2,7 @@ As primarily a graphical display system, you can configure servers and devices t
 
 This will be subject to additions in the future so you can fully get your geek on, each sprite is animated with random details for an extra busy look and feel.
 
-Each [service host](https://github.com/replaysMike/SystemMonitor/wiki/Monitoring-Service-Configuration#services) configuration can specify which sprites it would like to use using the following settings:
+Each [service host](https://github.com/replaysMike/SystemMonitor/wiki/Service-Configuration) configuration can specify which sprites it would like to use using the following settings:
 
 ```json
 {
