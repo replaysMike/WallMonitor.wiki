@@ -75,3 +75,58 @@ This page lists all of the monitors currently available. Each monitor requires i
 >
 >MatchType Variables: _Value_, _Threads_
 >
+
+
+## Pop3
+>
+>Description: Monitors POP3 service response and accessibility.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Port": 110,
+>  "Username": "user1@example.com"
+>  "Password": "mypassword"
+>}
+>```
+>
+>#### Port
+>`[int]` The port number of the POP3 server. (optional) _Default: 110_
+>
+>#### Username
+>`[string]` The POP3 account username/email
+>
+>#### Password
+>`[string]` The account password
+>
+
+
+## Plex
+>
+>Description: Monitors Plex service response.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Url": "",
+>  "Port": 32400,
+>  "Headers": [""]
+>  "Body": ""
+>}
+>```
+>
+>#### Url
+>`[string]` The url of the Plex server, if different from parent service. (optional)
+>
+>
+>#### Port
+>`[int]` The port number of the Plex server. (optional) _Default: 32400_
+>
+>#### Headers
+>`[object]` Additional headers to include. (optional)
+>
+>#### Body
+>`[string]` HTML Body to include in the request. (optional)
+>
