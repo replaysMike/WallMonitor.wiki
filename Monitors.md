@@ -406,10 +406,186 @@ This page lists all of the monitors currently available. Each monitor requires i
 >#### MatchType
 >`[string]` The evaluation expression to indicate success. (optional) See [MatchType](https://github.com/replaysMike/SystemMonitor/wiki/MatchType)
 >
-> Extended Notes: Values is represented as an array, so you can confirm the existence of all expected records matching the DNS record type.
+>MatchType Variables: _Values_, _Count_
+>
+> Values is represented as an array, so you can confirm the existence of all expected records matching the DNS record type.
 >
 > _Example_: "Count = 4 AND Values[0] = \"ns-1312.awsdns-36.org\" AND Values[1] = \"ns-1588.awsdns-06.co.uk\" AND Values[2] = \"ns-347.awsdns-43.com\" AND Values[3] = \"ns-992.awsdns-60.net\""
 >
+
+
+
+## Dlna
 >
->MatchType Variables: _Values_, _Count_
+>Description: Monitors DLNA/UPnP server response.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Url": "",
+>  "Port": 32469,
+>  "Method": "GET",
+>  "UserAgent": "",
+>  "Headers": [""]
+>  "Body": ""
+>}
+>```
+>
+>#### Url
+>`[string]` The url and path of the server, if different from parent service. (optional)
+>
+>#### Port
+>`[int]` The port number of the Dlna server. (optional) _Default: 32469_
+>
+>#### Method
+>`[string]` The HTTP method to use for the request. (optional) _Default: "GET"_
+>
+>#### UserAgent
+>`[string]` UserAgent to use for request. (optional)
+>
+>#### Headers
+>`[object]` Additional headers to include. (optional)
+>
+>#### Body
+>`[string]` HTML Body to include in the request. (optional)
+>
+
+
+## SqlServer
+>
+>Category: Databases
+>
+>Description: Monitors SqlServer database with optional query execution.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "ConnectionString": "",
+>  "Query": "SELECT COUNT(*) FROM MyTable",
+>  "MatchType": "Value > 0"
+>}
+>```
+>
+>#### ConnectionString
+>`[string]` The url and path of the server, if different from parent service. (optional)
+>
+>#### Query
+>`[string]` A Sql query to execute. A query should either return a scalar value such as a count or single numeric value, or a record set that can be counted. (optional)
+>
+>#### MatchType
+>`[string]` The evaluation expression to indicate success. (optional) See [MatchType](https://github.com/replaysMike/SystemMonitor/wiki/MatchType)
+>
+>MatchType Variables: _Value_, _Count_
+>
+
+
+
+## MySqlServer
+>
+>Category: Databases
+>
+>Description: Monitors MySql/MariaDb database with optional query execution.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "ConnectionString": "",
+>  "Query": "SELECT COUNT(*) FROM mytable",
+>  "MatchType": "Value > 0"
+>}
+>```
+>
+>#### ConnectionString
+>`[string]` The url and path of the server, if different from parent service. (optional)
+>
+>#### Query
+>`[string]` A Sql query to execute. A query should either return a scalar value such as a count or single numeric value, or a record set that can be counted. (optional)
+>
+>#### MatchType
+>`[string]` The evaluation expression to indicate success. (optional) See [MatchType](https://github.com/replaysMike/SystemMonitor/wiki/MatchType)
+>
+>MatchType Variables: _Value_, _Count_
+>
+
+
+
+## PostgresqlServer
+>
+>Category: Databases
+>
+>Description: Monitors Postgresql database with optional query execution.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "ConnectionString": "",
+>  "Query": "SELECT COUNT(*) FROM mytable",
+>  "MatchType": "Value > 0"
+>}
+>```
+>
+>#### ConnectionString
+>`[string]` The url and path of the server, if different from parent service. (optional)
+>
+>#### Query
+>`[string]` A Sql query to execute. A query should either return a scalar value such as a count or single numeric value, or a record set that can be counted. (optional)
+>
+>#### MatchType
+>`[string]` The evaluation expression to indicate success. (optional) See [MatchType](https://github.com/replaysMike/SystemMonitor/wiki/MatchType)
+>
+>MatchType Variables: _Value_, _Count_
+>
+
+
+
+## OracleServer
+>
+>Category: Databases
+>
+>Description: Monitors Oracle database with optional query execution.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "ConnectionString": "",
+>  "Query": "SELECT COUNT(*) FROM mytable",
+>  "MatchType": "Value > 0"
+>}
+>```
+>
+>#### ConnectionString
+>`[string]` The url and path of the server, if different from parent service. (optional)
+>
+>#### Query
+>`[string]` A Sql query to execute. A query should either return a scalar value such as a count or single numeric value, or a record set that can be counted. (optional)
+>
+>#### MatchType
+>`[string]` The evaluation expression to indicate success. (optional) See [MatchType](https://github.com/replaysMike/SystemMonitor/wiki/MatchType)
+>
+>MatchType Variables: _Value_, _Count_
+>
+
+
+
+## RedisServer
+>
+>Category: Databases
+>
+>Description: Monitors Redis database with optional query execution.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Endpoint": "localhost:12000",
+>}
+>```
+>
+>#### Endpoint
+>`[string]` The full endpoint address of the server.
 >
