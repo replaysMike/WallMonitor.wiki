@@ -23,6 +23,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 ## Smtp
 >
 >Description: Monitors SMTP service response and accessibility.
+>
 >Limitations: Only PLAIN auth is currently suppported.
 >
 >Configuration Example:
