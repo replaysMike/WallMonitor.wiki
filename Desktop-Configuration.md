@@ -37,7 +37,10 @@ Example configuration:
 `[array]` An array of MonitorHost objects.
 
 * `Name` - the display name of the monitoring service. Will be displayed if the monitoring service is unreachable.
-* `Endpoint` - the protocol, address and port where the Monitoring Service is installed. Examples: `tcp://127.0.0.1:3600` for TCP, `udp://@239.0.0.1:1234` for UDP Multicast. This must match the configured settings on the Monitoring Service as well.
+* `Endpoint` - the protocol, address and port where the Monitoring Service is installed. This must match the configured settings on the Monitoring Service as well.
+  * _Examples:_ 
+    * `tcp://127.0.0.1:3600` for TCP
+    * `udp://@239.0.0.1:1234` for UDP Multicast. 
 * `OrderId` - the order in which to display servers handled by this service.
 * `EncryptionKey` - a unique passphrase to use as the encryption key for all monitoring traffic. Must be configured with the same value on the Monitoring Service as well.
 
