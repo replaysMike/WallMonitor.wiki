@@ -5,6 +5,8 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 ## TcpPort
 >
+>Category: Protocol
+>
 >Description: Monitors that a specified TCP port is open.
 >
 >Configuration Example:
@@ -21,6 +23,8 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 ## Smtp
+>
+>Category: Application
 >
 >Description: Monitors SMTP service response and accessibility.
 >
@@ -55,6 +59,8 @@ This page lists all of the monitors currently available. Each monitor requires i
 >
 
 ## Process
+>
+>Category: Application
 >
 >Description: Monitors existence of a running process executable.
 >
@@ -104,6 +110,8 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 ## Plex
 >
+>Category: Application
+>
 >Description: Monitors Plex service response.
 >
 >Configuration Example:
@@ -135,6 +143,8 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 ## NzbGet
+>
+>Category: Application
 >
 >Description: Monitors NzbGet server state.
 >
@@ -216,6 +226,8 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 ## Imap
 >
+>Category: Application
+>
 >Description: Monitors IMAP email service availability.
 >
 >Configuration Example:
@@ -274,6 +286,8 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 ## Https
+>
+>Category: Application
 >
 >Description: Monitors HTTPS service response and certificate status.
 >
@@ -336,6 +350,8 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 ## Http
 >
+>Category: Application
+>
 >Description: Monitors HTTP service response.
 >
 >Configuration Example:
@@ -385,6 +401,8 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 ## Dns
 >
+>Category: Application
+>
 >Description: Monitors DNS service query response.
 >
 >Configuration Example:
@@ -416,6 +434,8 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 ## Dlna
+>
+>Category: Application
 >
 >Description: Monitors DLNA/UPnP server response.
 >
@@ -746,4 +766,39 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[string]` The evaluation expression to indicate success. (optional) See [MatchType](https://github.com/replaysMike/SystemMonitor/wiki/MatchType)
 >
 >MatchType Variables: _Value_, _Count_
+>
+
+
+
+
+## Agent
+>
+>Category: Special
+>
+>Description: Monitors multiple hardware instruments or monitors on a remote agent service.
+>
+>Configuration Example: (more details available at [Agent Configuration](https://github.com/replaysMike/SystemMonitor/wiki/AgentConfiguration))
+>
+>```json
+>{
+>  "Instrument": "DiskAvailable",
+>  "Argument": "C",
+>  "Range": "0-DiskInstalled",
+>  "Units": "Gb",
+>}
+>```
+>
+>#### Instrument
+>`[string]` A hardware instrument to monitor, or any other Monitor name excluding "Agent".
+>
+> _Supported Hardware Instruments_: "CPU", "MemoryAvailable", "MemoryInstalled", "DiskAvailable", "DiskInstalled", "Process"
+>
+>#### Argument
+>`[string]` An argument to pass to the instrument. In the case of the "DiskAvailable" instrument, this would be the drive letter.
+>
+>#### Range
+>`[string]` Override the default range. Example: "0-MemoryInstalled", or "0-DiskInstalled", "0-1.0" would be valid instrument ranges.
+>
+>#### Units
+>`[string]` Override the default units in which to display the value in the UI. Valid values: "Auto", "Value", "Time", "Bytes", "Kb", "Mb", "Gb", "Tb", "Pb"
 >
