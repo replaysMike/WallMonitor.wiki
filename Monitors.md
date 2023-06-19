@@ -235,7 +235,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[int]` The port number of the service. (optional) _Default: 993_
 >
 >#### Protocol
->`[string]` The Ssl protocol to use. Valid values: None, Tls11, Tls12, Tls13
+>`[string]` The Ssl protocol to use. Valid values: "None", "Tls11", "Tls12", "Tls13"
 >
 >#### Username
 >`[string]` The account username/email.
@@ -317,7 +317,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[string]` HTML Body to include in the request. (optional)
 >
 >#### Protocol
->`[string]` The Ssl protocol to use. Valid values: None, Tls11, Tls12, Tls13
+>`[string]` The Ssl protocol to use. Valid values: "None", "Tls11", "Tls12", "Tls13"
 >
 >#### AllowAnyCertificate
 >`[bool]` True to allow any certificate, ignoring SSL certificate errors (overriding AllowNameMismatch).
@@ -330,4 +330,86 @@ This page lists all of the monitors currently available. Each monitor requires i
 >
 >
 >MatchType Variables: _HttpResponseCode_, _ResponseTime_
+>
+
+
+
+## Http
+>
+>Description: Monitors HTTP service response.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Url": "",
+>  "Port": 80,
+>  "ResolveUrl": false,
+>  "Method": "GET",
+>  "UserAgent": "",
+>  "Headers": [""]
+>  "Body": ""
+>  "MatchType": "HttpResponseCode >= 200 AND HttpResponseCode < 400",
+>}
+>```
+>
+>#### Url
+>`[string]` The url and path of the server, if different from parent service. (optional)
+>
+>#### Port
+>`[int]` The port number of the http server. (optional) _Default: 80_
+>
+>#### ResolveUrl
+>`[bool]` True to force resolving of the Url to an Ip Address. (optional)
+>
+>#### Method
+>`[string]` The HTTP method to use for the request. (optional) _Default: "GET"_
+>
+>#### UserAgent
+>`[string]` UserAgent to use for request. (optional)
+>
+>#### Headers
+>`[object]` Additional headers to include. (optional)
+>
+>#### Body
+>`[string]` HTML Body to include in the request. (optional)
+>
+>#### MatchType
+>`[string]` The evaluation expression to indicate success. (optional) See [MatchType](https://github.com/replaysMike/SystemMonitor/wiki/MatchType)
+>
+>
+>MatchType Variables: _HttpResponseCode_, _ResponseTime_
+>
+
+
+
+## Dns
+>
+>Description: Monitors DNS service query response.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Host": "",
+>  "Type": "A",
+>  "MatchType": "HttpResponseCode >= 200 AND HttpResponseCode < 400",
+>}
+>```
+>
+>#### Host
+>`[string]` The url and path of the server, if different from parent service. (optional)
+>
+>#### Type
+>`[string]` The type of DNS record to query. Valid values: "A", "SOA", "NS", "MX", _Default: "A"_
+>
+>#### MatchType
+>`[string]` The evaluation expression to indicate success. (optional) See [MatchType](https://github.com/replaysMike/SystemMonitor/wiki/MatchType)
+>
+> Extended Notes: Values is represented as an array, so you can confirm the existence of all expected records matching the DNS record type.
+>
+> _Example_: "Count = 4 AND Values[0] = \"ns-1312.awsdns-36.org\" AND Values[1] = \"ns-1588.awsdns-06.co.uk\" AND Values[2] = \"ns-347.awsdns-43.com\" AND Values[3] = \"ns-992.awsdns-60.net\""
+>
+>
+>MatchType Variables: _Values_, _Count_
 >
