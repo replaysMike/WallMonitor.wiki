@@ -56,6 +56,10 @@ There are many built-in monitors that come with SystemMonitor. If you feel an im
 * Memory
 * Disk
 
+## Configuring
+
+See [Getting Started](https://github.com/replaysMike/SystemMonitor/wiki/GettingStarted)
+
 ## Q & A
 
 How many servers/services are supported?
@@ -69,3 +73,7 @@ Can I display on both Windows and Unix operating systems?
 How can I access hardware information such as CPU/Memory/Disk remotely?
 >
 > You can install the SystemMonitor Agent on the target machine to allow monitoring services to query information.
+
+Is SystemMonitor secure?
+>
+> SystemMonitor's proprietary protocol has optional support for encryption of the monitoring traffic. Simply provide an encryption key passphrase and all messaging will be encrypted using AES256.
