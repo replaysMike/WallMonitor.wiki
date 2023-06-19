@@ -2,7 +2,7 @@ Communication between Monitoring Services, Agents and Desktops can be encrypted 
 
 Setting the `EncryptionKey` to a randomly generated key/passphrase of your choice on all services will enable AES-256 encryption on the communication protocol.
 
-It is recommended that `EncryptionKey` values be at least 32 characters in length. Shorter values will be padded with zeros which makes your key slightly less secure. [CodeIgniter keys from this tool](https://randomkeygen.com) is handy for quickly generating keys.
+It is recommended that `EncryptionKey` values be at least 32 characters in length. Shorter values will be padded with zeros which makes your key slightly less secure. [CodeIgniter keys generated from this online tool](https://randomkeygen.com) is handy for quickly generating keys.
 
 ## Using Different Keys
 
