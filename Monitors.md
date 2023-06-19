@@ -214,3 +214,38 @@ This page lists all of the monitors currently available. Each monitor requires i
 
 
 
+## Imap
+>
+>Description: Monitors IMAP email service availability.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Port": 993,
+>  "Username": "",
+>  "Password": "",
+>  "AllowAnyCertificate": true,
+>  "AllowNameMismatch": true,
+>  "Protocol": "Tls12"
+>}
+>```
+>
+>#### Port
+>`[int]` The port number of the service. (optional) _Default: 993_
+>
+>#### Protocol
+>`[string]` The Ssl protocol to use. Valid values: None, Tls11, Tls12, Tls13
+>
+>#### Username
+>`[string]` The account username/email.
+>
+>#### Password
+>`[string]` The account password.
+>
+>#### AllowAnyCertificate
+>`[bool]` True to allow any certificate, ignoring SSL certificate errors (overriding AllowNameMismatch).
+>
+>#### AllowNameMismatch
+>`[bool]` True to allow certificate name mismatch.
+>
