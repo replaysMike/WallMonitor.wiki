@@ -19,7 +19,6 @@ Example configuration:
       "Attempts": 1,
       "Enabled": true,
       "Notify": false,
-      // Schedule as an Interval (00:00:00) OR extended chrontab format (sec min hour day month dayofweek). Example: 0/30 0 0 0 0 0 for every 30 seconds.
       "Schedule": "00:00:10",
       "Configuration": {
         // monitor specific configuration
