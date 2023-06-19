@@ -1,6 +1,6 @@
-As primarily a graphical display system, you can configure servers and devices to use different sprites of your choice.
+As primarily a graphical display system, you can configure servers and devices to use different sprites of your choice. Built-in sprites are high resolution, suitable for large and small displays and each sprite is animated with random details for an extra busy look and feel.
 
-This will be subject to additions in the future so you can fully get your geek on, each sprite is animated with random details for an extra busy look and feel.
+This will be subject to additions in the future so you can fully get your geek on.
 
 Each [service host](https://github.com/replaysMike/SystemMonitor/wiki/Service-Configuration) configuration can specify which sprites it would like to use using the following settings:
 
