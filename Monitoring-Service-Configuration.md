@@ -5,6 +5,7 @@ Configuration uses JSON formatted files. It is located in the installation folde
 Example (full) configuration:
 
 ```json
+{
  "Configuration": {
     "MaxThreads": 10,
     "Endpoint": "tcp://127.0.0.1:3600",
@@ -97,7 +98,7 @@ _Default: 10_
 _Default: true_
 
 ### Services
-`[array]` The array of service configurations. Normally you can leave this empty, as it is preferred to create a separate file for each server/host you wish to monitor. Individual configurations should be stored in the `/Monitors` folder with a .json file extension.
+`[array]` The array of service configurations. Normally you can leave this empty, as it is preferred to create a separate file for each server/host you wish to monitor. Individual configurations should be stored in the `/Monitors` folder with a .json file extension. For syntax, see [Service Configuration](https://github.com/replaysMike/SystemMonitor/wiki/Service-Configuration)
 
 ### AllowFrom
 `[array]` An array of strings indicating IP Addresses or CIDR subnets to allow connections from. See [CIDR Notation](https://docs.netgate.com/pfsense/en/latest/network/cidr.html)
@@ -290,3 +291,9 @@ Valid values:
 
 ##### SnmpV3EngineId
 `[string]` An optional EngineId value to override the default EngineId of '80001F8880E5630000B61FF450', for SNMP Versions >= V3 only.
+
+### EncryptionKey
+`[string]` A unique passphrase to use as the encryption key for all monitoring traffic. Must be configured with the same value on the Agent and Desktop as well.
+
+### LicenseKey
+`[string]` If you purchased a license, specify the license key. 
