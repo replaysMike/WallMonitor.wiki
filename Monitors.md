@@ -22,6 +22,36 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[int]` The port number to monitor.
 >
 
+
+
+### UdpMulticast
+>
+>Category: Protocol
+>
+>Description: Monitors that a specified UDP multicast stream is receiving packets.
+>
+>Configuration Example:
+>
+>```json
+>{
+>  "Uri": "udp://@239.0.0.2:1235",
+>  "MatchType": "StartsWith(Data, \"0x010\") AND ResponseTime < TimeoutMilliseconds",
+>  "TimeoutMilliseconds": 5000
+>}
+>```
+>
+>#### Uri
+>`[string]` The UDP multicast address to monitor. Example: `udp://@239.0.0.2:1235`
+>
+>#### TimeoutMilliseconds
+>`[int]` The timeout in milliseconds to wait for a UDP packet. (optional) _Default: 8000_
+>
+>#### MatchType
+>`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>
+>MatchType Variables: _ResponseTime_, _TimeoutMilliseconds_, _Data_
+>
+
 ## Application Monitors
 
 ### Smtp
