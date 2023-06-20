@@ -15,7 +15,6 @@ This page lists all of the monitors currently available. Each monitor requires i
 >```json
 >{
 >  "Port": 25,
->  "MatchType": "StartsWith(Data, \"0x010\") AND ResponseTime < TimeoutMilliseconds",
 >  "TimeoutMilliseconds": 5000
 >}
 >```
@@ -24,12 +23,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[int]` The port number to monitor.
 >
 >#### TimeoutMilliseconds
->`[int]` The timeout in milliseconds to wait for a TCP packet. (optional) _Default: 8000_
->
->#### MatchType
->`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
->
->MatchType Variables: _ResponseTime_, _TimeoutMilliseconds_, _Data_
+>`[int]` The timeout in milliseconds to wait for connecting to the TCP port. (optional) _Default: 1000_
 >
 
 
