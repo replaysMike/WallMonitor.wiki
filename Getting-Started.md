@@ -1,12 +1,12 @@
 ## Understanding the architecture
 
-There are 3 components to SystemMonitor:
+There are 3 components to Wall Monitor:
 
 * **Desktop**- for viewing
 * **Monitoring Service** - for monitoring
 * **Agent** - for accessing hardware or unexposed services
 
-![Architecture](https://github.com/replaysMike/SystemMonitor/assets/2531058/c491e883-1b69-4cd2-b19c-ebd1fae85667)
+![Architecture](https://github.com/replaysMike/WallMonitor/assets/2531058/c491e883-1b69-4cd2-b19c-ebd1fae85667)
 
 ### Desktop
 The Desktop application is the only user interface for viewing your system state. It is essentially a dumb-terminal - it does not do any monitoring itself. You can have a single Desktop or multiple in different locations. Each Desktop will maintain a connection to one or more Monitoring Services and receive status events.
@@ -24,53 +24,53 @@ Installation methods will depend on your choice of operating system for each of 
 ## Desktop installation
 
 >### Windows
->For Windows, select the [Desktop installation](https://github.com/replaysMike/SystemMonitor) exe and run it on the computer you wish to use for display purposes.
+>For Windows, select the [Desktop installation](https://github.com/replaysMike/WallMonitor) exe and run it on the computer you wish to use for display purposes.
 >
 >### Unix/OSX
 >For Unix and OSX systems, you can install using apt or brew.
 >
 >Installing with apt
 >```bash
->sudo apt-get install systemmonitor-desktop
+>sudo apt-get install wallmonitor-desktop
 >```
 >
 >Installing with brew
 >```bash
->sudo brew install systemmonitor-desktop
+>sudo brew install wallmonitor-desktop
 >```
 
 ## Monitoring Service installation
 
 >### Windows
->For Windows, select the [Monitoring Service installation](https://github.com/replaysMike/SystemMonitor) exe and run it on the computer(s) you will use for monitoring servers/services.
+>For Windows, select the [Monitoring Service installation](https://github.com/replaysMike/WallMonitor) exe and run it on the computer(s) you will use for monitoring servers/services.
 >
 >### Unix/OSX
 >For Unix and OSX systems, you can install using apt or brew.
 >
 >Installing with apt
 >```bash
->sudo apt-get install systemmonitor-monitoringservice
+>sudo apt-get install wallmonitor-monitoringservice
 >```
 >
 >Installing with brew
 >```bash
->sudo brew install systemmonitor-monitoringservice
+>sudo brew install wallmonitor-monitoringservice
 >```
 
 ## Agent installation
 
 >### Windows
->For Windows, select the [Agent installation](https://github.com/replaysMike/SystemMonitor) exe and run it on the computer you need to expose information on.
+>For Windows, select the [Agent installation](https://github.com/replaysMike/WallMonitor) exe and run it on the computer you need to expose information on.
 >
 >### Unix/OSX
 >For Unix and OSX systems, you can install using apt or brew.
 >
 >Installing with apt
 >```bash
->sudo apt-get install systemmonitor-agent
+>sudo apt-get install wallmonitor-agent
 >```
 >
 >Installing with brew
 >```bash
->sudo brew install systemmonitor-agent
+>sudo brew install wallmonitor-agent
 >```
