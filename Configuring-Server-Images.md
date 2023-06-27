@@ -12,7 +12,7 @@ Each [service host](https://github.com/replaysMike/SystemMonitor/wiki/Service-Co
 }
 ```
 
-There are two configurable values: `ImageTheme` and `ImageSize`. There are currently 4 image themes and 3 image sizes to choose from in each theme.
+There are two configurable values: `ImageTheme` and `ImageSize`. There are currently 4 image themes and 3 image sizes to choose from in each theme. There is also a special Data mode when the ImageTheme and ImageSize are set to 0.
 
 # Data Mode
 If you wish to display a value instead of a server image, you can set the **ImageTheme = 0** and **ImageSize = 0**. This will replace the server image with a numeric value and display the value of the first service in the list.
