@@ -1,15 +1,15 @@
-# Welcome to the SystemMonitor wiki!
+# Welcome to the Wall Monitor wiki!
 
-SystemMonitor is a graphical open-source network monitoring application that is cross-platform. It was designed to accommodate wall based or multiple displays used for centralized monitoring of many servers & services.
+Wall Monitor is a graphical open-source network monitoring application that is cross-platform. It was designed to accommodate wall based or multiple displays used for centralized monitoring of many servers & services.
 
 ## Screenshots
 
-![image](https://github.com/replaysMike/SystemMonitor/assets/2531058/746a06c8-1abd-49fb-85ff-ea8a86987e6f)
+![image](https://github.com/replaysMike/WallMonitor/assets/2531058/746a06c8-1abd-49fb-85ff-ea8a86987e6f)
 
 Figure 1. Multi-server and service state monitoring graphically displayed
 
 
-![image](https://github.com/replaysMike/SystemMonitor/assets/2531058/52ddc59d-978f-42e6-8ea4-c09ae368e089)
+![image](https://github.com/replaysMike/WallMonitor/assets/2531058/52ddc59d-978f-42e6-8ea4-c09ae368e089)
 
 Figure 2. Servers and services state are clearly indicated
 
@@ -29,7 +29,7 @@ Figure 2. Servers and services state are clearly indicated
 
 ## Monitors currently supported
 
-There are many built-in monitors that come with SystemMonitor. If you feel an important monitor is missing, create a [Feature Request](https://github.com/replaysMike/SystemMonitor/issues) or contribute by submitting a pull-request.
+There are many built-in monitors that come with Wall Monitor. If you feel an important monitor is missing, create a [Feature Request](https://github.com/replaysMike/WallMonitor/issues) or contribute by submitting a pull-request.
 
 * TcpPort
 * Udp Multicast & Unicast message monitoring
@@ -58,7 +58,7 @@ There are many built-in monitors that come with SystemMonitor. If you feel an im
 
 ## Configuring
 
-See [Getting Started](https://github.com/replaysMike/SystemMonitor/wiki/GettingStarted)
+See [Getting Started](https://github.com/replaysMike/WallMonitor/wiki/GettingStarted)
 
 ## Q & A
 
@@ -68,12 +68,12 @@ How many servers/services are supported?
 
 Can I display on both Windows and Unix operating systems?
 >
-> Yes! SystemMonitor uses cross-platform graphics and sound support as long as the Desktop application is run in a windowed environment.
+> Yes! Wall Monitor uses cross-platform graphics and sound support as long as the Desktop application is run in a windowed environment.
 
 How can I access hardware information such as CPU/Memory/Disk remotely?
 >
-> You can install the SystemMonitor Agent on the target machine to allow monitoring services to query information.
+> You can install the Wall Monitor Agent on the target machine to allow monitoring services to query information.
 
-Is SystemMonitor secure?
+Is Wall Monitor secure?
 >
-> SystemMonitor's proprietary protocol has optional support for encryption of the monitoring traffic. Simply provide an encryption key passphrase and all messaging will be encrypted using AES256.
+> Wall Monitor's proprietary protocol has optional support for encryption of the monitoring traffic. Simply provide an encryption key passphrase and all messaging will be encrypted using AES256.
