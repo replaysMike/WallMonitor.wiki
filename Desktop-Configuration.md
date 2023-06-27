@@ -1,6 +1,6 @@
 Desktop configuration is required after installation to specify the location of one or more Monitoring Services you want to connect to.
 
-Configuration uses JSON formatted files. It is located in the installation folder of the SystemMonitor Desktop application, named `appsettings.json`. On Windows the default location is `C:\Program Files\SystemMonitor.Desktop\appsettings.json`.
+Configuration uses JSON formatted files. It is located in the installation folder of the Wall Monitor Desktop application, named `appsettings.json`. On Windows the default location is `C:\Program Files\WallMonitor.Desktop\appsettings.json`.
 
 Example configuration:
 
