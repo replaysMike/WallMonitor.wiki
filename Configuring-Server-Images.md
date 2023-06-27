@@ -14,6 +14,38 @@ Each [service host](https://github.com/replaysMike/SystemMonitor/wiki/Service-Co
 
 There are two configurable values: `ImageTheme` and `ImageSize`. There are currently 4 image themes and 3 image sizes to choose from in each theme.
 
+# Data Mode
+If you wish to display a value instead of a server image, you can set the **ImageTheme = 0** and **ImageSize = 0**. This will replace the server image with a numeric value and display the value of the first service in the list.
+
+![image](https://github.com/replaysMike/SystemMonitor/assets/2531058/c55cac8e-c488-4d4d-8c6c-a7b5bc49f3c7)
+
+## Data Mode Example
+
+The following will display the total users from a Sql Server database using the `SqlServer` monitor.
+
+```json
+{
+  "DisplayName": "Total Users",
+  "ImageTheme": 0,
+  "ImageSize": 0,
+  "Monitors": [
+{
+      "DisplayName": "Users",
+      "Monitor": "SqlServer",
+      "Enabled": true,
+      "Configuration": {
+        "ConnectionString": "Server=localhost;Database=MyDatabase;Trusted_Connection=True;TrustServerCertificate=True;Integrated Security=True;",
+        "Query": "SELECT COUNT(*) FROM Users",
+      }
+    },
+  ]
+}
+```
+
+# Image Mode
+
+Specifying an ImageTheme and ImageSize greater than 0 will display the appropriate sprite.
+
 ## ImageTheme 1
 >ImageSize 1
 >
