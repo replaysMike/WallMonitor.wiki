@@ -1,6 +1,6 @@
 Monitoring Service configuration is required after installation to specify all of the servers, services you wish to monitor. You can also optionally configure Email, SMS and SNMP notifications.
 
-Configuration uses JSON formatted files. It is located in the installation folder of the SystemMonitor Monitoring Service application, named `appsettings.json`. On Windows the default location is `C:\Program Files\SystemMonitor.MonitoringService\appsettings.json`.
+Configuration uses JSON formatted files. It is located in the installation folder of the Wall Monitor Monitoring Service application, named `appsettings.json`. On Windows the default location is `C:\Program Files\WallMonitor.MonitoringService\appsettings.json`.
 
 Example (full) configuration:
 
@@ -29,9 +29,9 @@ Example (full) configuration:
         "MinAlertInterval": "00:05:00",
         "EmailProvider": "Smtp",
         "Timeout": "00:00:05",
-        "FromEmailAddress": "no-reply@systemmonitor.net",
+        "FromEmailAddress": "no-reply@wallmonitor.net",
         "FromEmailName": "System Monitor",
-        "ReplyToEmailAddress": "no-reply@systemmonitor.net",
+        "ReplyToEmailAddress": "no-reply@wallmonitor.net",
         "SmtpServer": "127.0.0.1",
         "Port": 25,
         "SmtpUsername": "",
@@ -98,7 +98,7 @@ _Default: 10_
 _Default: true_
 
 ### Services
-`[array]` The array of service configurations. Normally you can leave this empty, as it is preferred to create a separate file for each server/host you wish to monitor. Individual configurations should be stored in the `/Monitors` folder with a .json file extension. For syntax, see [Service Configuration](https://github.com/replaysMike/SystemMonitor/wiki/Service-Configuration)
+`[array]` The array of service configurations. Normally you can leave this empty, as it is preferred to create a separate file for each server/host you wish to monitor. Individual configurations should be stored in the `/Monitors` folder with a .json file extension. For syntax, see [Service Configuration](https://github.com/replaysMike/WallMonitor/wiki/Service-Configuration)
 
 ### AllowFrom
 `[array]` An array of strings indicating IP Addresses or CIDR subnets to allow connections from. See [CIDR Notation](https://docs.netgate.com/pfsense/en/latest/network/cidr.html)
