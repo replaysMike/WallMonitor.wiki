@@ -29,7 +29,7 @@ The following will display the total users from a Sql Server database using the 
   "ImageTheme": 0,
   "ImageSize": 0,
   "Monitors": [
-{
+    {
       "DisplayName": "Users",
       "Monitor": "SqlServer",
       "Enabled": true,
@@ -37,7 +37,7 @@ The following will display the total users from a Sql Server database using the 
         "ConnectionString": "Server=localhost;Database=MyDatabase;Trusted_Connection=True;TrustServerCertificate=True;Integrated Security=True;",
         "Query": "SELECT COUNT(*) FROM Users",
       }
-    },
+    }
   ]
 }
 ```
