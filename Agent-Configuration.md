@@ -53,7 +53,7 @@ Here we show a server/host configuration that defines 2 agent services to be mon
 There are several items to note. 
 1. A `Port` number is specified for the parent server at IP "192.168.1.33", which is the IP and Port the Agent service is configured to listen on.
 2. The monitor name is always `Agent` as it is the monitor that handles communication between the monitoring service and agent service.
-3. The `Instrument` specifies either the name of a hardware instrument, or the name of a [Monitor](https://github.com/replaysMike/SystemMonitor/wiki/Monitors).
+3. The `Instrument` specifies either the name of a hardware instrument, or the name of a [Monitor](https://github.com/replaysMike/WallMonitor/wiki/Monitors).
 
 
 ### Example 2:
@@ -119,8 +119,8 @@ Here we show 3 hardware instruments that normally would not be easily accessible
 There are several items to note. 
 1. Three different hardware instruments were specified: `MemoryAvailable`, `DiskAvailable`, and `Process`.
 2. In the `DiskAvailable` instrument, we pass an `Argument` to tell the instrument which drive to monitor.
-3. In the `Process` instrument, we monitor for the existence of a running executable named `sqlservr.exe`, and want to send [configured notifications](https://github.com/replaysMike/SystemMonitor/wiki/Monitoring-Service-Configuration#notifications) for any failures.
+3. In the `Process` instrument, we monitor for the existence of a running executable named `sqlservr.exe`, and want to send [configured notifications](https://github.com/replaysMike/WallMonitor/wiki/Monitoring-Service-Configuration#notifications) for any failures.
 
 ## Encryption
 
-Communication between an Agent and a Monitoring Service can be encrypted using AES-256 simply by setting the `EncryptionKey` property on both services. The encryption key must be the same between any Monitoring Service and Agent it connects to. See [Encryption Support](https://github.com/replaysMike/SystemMonitor/wiki/EncryptionSupport) for more details.
+Communication between an Agent and a Monitoring Service can be encrypted using AES-256 simply by setting the `EncryptionKey` property on both services. The encryption key must be the same between any Monitoring Service and Agent it connects to. See [Encryption Support](https://github.com/replaysMike/WallMonitor/wiki/EncryptionSupport) for more details.
