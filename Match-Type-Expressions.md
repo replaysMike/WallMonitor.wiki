@@ -1,12 +1,12 @@
-Match Type is a configuration parameter passed to a [Monitor](https://github.com/replaysMike/SystemMonitor/wiki/Monitors) that is evaluated as an expression to determine if a Monitor should be considered in UP or DOWN state. In some monitors this isn't required as the state is obvious to determine - such as a port being reachable or not. However in certain types of Monitors that involve querying data you can specify how you would like to evaluate the UP state.
+Match Type is a configuration parameter passed to a [Monitor](https://github.com/replaysMike/WallMonitor/wiki/Monitors) that is evaluated as an expression to determine if a Monitor should be considered in UP or DOWN state. In some monitors this isn't required as the state is obvious to determine - such as a port being reachable or not. However in certain types of Monitors that involve querying data you can specify how you would like to evaluate the UP state.
 
 Match Type expressions are simple boolean expressions that can be combined with supported values specified in the documentation as `MatchType Variables`. 
 
 ## Example 1:
 
-The [Sql Server Monitor](https://github.com/replaysMike/SystemMonitor/wiki/Monitors#sqlserver) defines two _MatchType Variables_: `HttpResponseCode`, and `Count`.
+The [Sql Server Monitor](https://github.com/replaysMike/WallMonitor/wiki/Monitors#sqlserver) defines two _MatchType Variables_: `HttpResponseCode`, and `Count`.
 
-Take the following [Sql Server Monitor](https://github.com/replaysMike/SystemMonitor/wiki/Monitors#sqlserver) example configuration:
+Take the following [Sql Server Monitor](https://github.com/replaysMike/WallMonitor/wiki/Monitors#sqlserver) example configuration:
 
 ```json
 {
@@ -29,9 +29,9 @@ The `MatchType` has two conditions specified: The scalar value `SUM(DailyRevenue
 
 ## Example 2:
 
-The [Http Monitor](https://github.com/replaysMike/SystemMonitor/wiki/Monitors#http) defines two _MatchType Variables_: `HttpResponseCode`, and `ResponseTime`.
+The [Http Monitor](https://github.com/replaysMike/WallMonitor/wiki/Monitors#http) defines two _MatchType Variables_: `HttpResponseCode`, and `ResponseTime`.
 
-Take the following [Http Monitor](https://github.com/replaysMike/SystemMonitor/wiki/Monitors#http) example configuration:
+Take the following [Http Monitor](https://github.com/replaysMike/WallMonitor/wiki/Monitors#http) example configuration:
 
 ```json
 {
