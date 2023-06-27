@@ -1,4 +1,4 @@
-This page lists all of the monitors currently available. Each monitor requires it's own Configuration values, loaded by the [Monitoring Service](https://github.com/replaysMike/SystemMonitor/wiki/Monitoring-Service-Configuration).
+This page lists all of the monitors currently available. Each monitor requires it's own Configuration values, loaded by the [Monitoring Service](https://github.com/replaysMike/WallMonitor/wiki/Monitoring-Service-Configuration).
 
 # All Monitors
 
@@ -51,7 +51,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[int]` The timeout in milliseconds to wait for a UDP packet. (optional) _Default: 8000_
 >
 >#### MatchType
->`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/WallMonitor/wiki/Match-Type-Expressions)
 >
 >MatchType Variables: _ResponseTime_, _TimeoutMilliseconds_, _Data_
 >
@@ -113,7 +113,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[string]` The name of the process.
 >
 >#### MatchType
->`[string]` The evaluation expression to indicate success. See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>`[string]` The evaluation expression to indicate success. See [Match-Type-Expressions](https://github.com/replaysMike/WallMonitor/wiki/Match-Type-Expressions)
 >
 >MatchType Variables: _Value_, _Threads_
 >
@@ -314,7 +314,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >}
 >```
 >#### MatchType
->`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/WallMonitor/wiki/Match-Type-Expressions)
 >
 >
 >MatchType Variables: _Value_
@@ -377,7 +377,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[bool]` True to allow certificate name mismatch.
 >
 >#### MatchType
->`[string]` The evaluation expression to indicate success. (optional) [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>`[string]` The evaluation expression to indicate success. (optional) [Match-Type-Expressions](https://github.com/replaysMike/WallMonitor/wiki/Match-Type-Expressions)
 >
 >
 >MatchType Variables: _HttpResponseCode_, _ResponseTime_
@@ -428,7 +428,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[string]` HTML Body to include in the request. (optional)
 >
 >#### MatchType
->`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/WallMonitor/wiki/Match-Type-Expressions)
 >
 >
 >MatchType Variables: _HttpResponseCode_, _ResponseTime_
@@ -459,7 +459,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[string]` The type of DNS record to query. Valid values: "A", "SOA", "NS", "MX", _Default: "A"_
 >
 >#### MatchType
->`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/WallMonitor/wiki/Match-Type-Expressions)
 >
 >MatchType Variables: _Values_, _Count_
 >
@@ -534,7 +534,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[string]` A Sql query to execute. A query should either return a scalar value such as a count or single numeric value, or a record set that can be counted. (optional)
 >
 >#### MatchType
->`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/WallMonitor/wiki/Match-Type-Expressions)
 >
 >MatchType Variables: _Value_, _Count_
 >
@@ -564,7 +564,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[string]` A Sql query to execute. A query should either return a scalar value such as a count or single numeric value, or a record set that can be counted. (optional)
 >
 >#### MatchType
->`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/WallMonitor/wiki/Match-Type-Expressions)
 >
 >MatchType Variables: _Value_, _Count_
 >
@@ -594,7 +594,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[string]` A Sql query to execute. A query should either return a scalar value such as a count or single numeric value, or a record set that can be counted. (optional)
 >
 >#### MatchType
->`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/WallMonitor/wiki/Match-Type-Expressions)
 >
 >MatchType Variables: _Value_, _Count_
 >
@@ -624,7 +624,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[string]` A Sql query to execute. A query should either return a scalar value such as a count or single numeric value, or a record set that can be counted. (optional)
 >
 >#### MatchType
->`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/WallMonitor/wiki/Match-Type-Expressions)
 >
 >MatchType Variables: _Value_, _Count_
 >
@@ -687,7 +687,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[double]` A value that can be used to scale the value measured by the counter. _Default: 1.0_
 >
 >#### MatchType
->`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/WallMonitor/wiki/Match-Type-Expressions)
 >
 >MatchType Variables: _Value_
 >
@@ -725,7 +725,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[string]` The sample mode to use. Valid values: "Average", "SingleCore"
 >
 >#### MatchType
->`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/WallMonitor/wiki/Match-Type-Expressions)
 >
 >MatchType Variables: _Value_
 >
@@ -803,7 +803,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >`[string]` The units in which to display the value in the UI. Valid values: "Auto", "Value", "Time", "Bytes", "Kb", "Mb", "Gb", "Tb", "Pb"
 >
 >#### MatchType
->`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/SystemMonitor/wiki/Match-Type-Expressions)
+>`[string]` The evaluation expression to indicate success. (optional) See [Match-Type-Expressions](https://github.com/replaysMike/WallMonitor/wiki/Match-Type-Expressions)
 >
 >MatchType Variables: _Value_, _Count_
 >
@@ -817,7 +817,7 @@ This page lists all of the monitors currently available. Each monitor requires i
 >
 >Description: Monitors multiple hardware instruments or monitors on a remote agent service.
 >
->Configuration Example: (more details available at [Agent Configuration](https://github.com/replaysMike/SystemMonitor/wiki/AgentConfiguration))
+>Configuration Example: (more details available at [Agent Configuration](https://github.com/replaysMike/WallMonitor/wiki/AgentConfiguration))
 >
 >```json
 >{
