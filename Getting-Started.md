@@ -4,9 +4,9 @@ There are 3 components to Wall Monitor:
 
 * **Desktop**- for viewing
 * **Monitoring Service** - for monitoring
-* **Agent** - for accessing hardware or unexposed services
+* **Agent** - optional, for accessing hardware or unexposed services
 
-![Architecture](https://github.com/replaysMike/WallMonitor/assets/2531058/c491e883-1b69-4cd2-b19c-ebd1fae85667)
+![Architecture](https://github.com/replaysMike/WallMonitor/assets/2531058/b9787e92-db52-47a1-914f-f4a13d729d9b)
 
 ### Desktop
 The Desktop application is the only user interface for viewing your system state. It is essentially a dumb-terminal - it does not do any monitoring itself. You can have a single Desktop or multiple in different locations. Each Desktop will maintain a connection to one or more Monitoring Services and receive status events.
