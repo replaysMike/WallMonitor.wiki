@@ -42,7 +42,7 @@ Installation methods will depend on your choice of operating system for each of 
 ### Desktop Configuration
 
 The configuration file `appsettings.json` needs to know what host/ip(s) your Monitoring Services are at, and some optional UI preferences.
-See [Desktop Configuration](https://github.com/replaysMike/WallMonitor/wiki/Desktop-Configuration) for more details.
+See [Desktop Configuration](https://github.com/replaysMike/WallMonitor/wiki/Desktop-Configuration) for more details and examples.
 
 ## Monitoring Service installation
 
@@ -66,7 +66,7 @@ See [Desktop Configuration](https://github.com/replaysMike/WallMonitor/wiki/Desk
 
 The configuration file `appsettings.json` will define all of the servers and services you want to monitor. By default, the Monitoring Service will scan for .json formatted files in the `Monitors\` sub-folder. Each server should have it's own configuration file which makes it easy to work with many servers. The `appsettings.json` configuration also has some settings for limiting connection access via IP address, enabling encryption, enabling email/sms notifications and choosing between TCP and UDP for sending events. If you have a license key, this configuration is where you will put it.
 
-See [Monitoring Service Configuration](https://github.com/replaysMike/WallMonitor/wiki/Monitoring-Service-Configuration) for more details.
+See [Monitoring Service Configuration](https://github.com/replaysMike/WallMonitor/wiki/Monitoring-Service-Configuration) for more details and examples.
 
 ## Agent installation
 
@@ -90,4 +90,4 @@ See [Monitoring Service Configuration](https://github.com/replaysMike/WallMonito
 
 The configuration file `appsettings.json` doesn't need as much configuration, however if you wish to restrict access by IP or are using encryption you will need to enable it in the configuration. The Monitoring Service will send it's configuration to the Agent so it knows what monitoring services should be enabled.
 
-See [Agent Configuration](https://github.com/replaysMike/WallMonitor/wiki/Agent-Configuration) for more details.
+See [Agent Configuration](https://github.com/replaysMike/WallMonitor/wiki/Agent-Configuration) for more details and examples.
