@@ -39,6 +39,11 @@ Installation methods will depend on your choice of operating system for each of 
 >sudo brew install wallmonitor-desktop
 >```
 
+### Configuration
+
+The configuration file `appsettings.json` needs to know where your monitoring services are installed, and optionally some UI preferences.
+See [Desktop Configuration](https://github.com/replaysMike/WallMonitor/wiki/Desktop-Configuration) for more details.
+
 ## Monitoring Service installation
 
 >### Windows
@@ -57,6 +62,12 @@ Installation methods will depend on your choice of operating system for each of 
 >sudo brew install wallmonitor-monitoringservice
 >```
 
+### Configuration
+
+The configuration file `appsettings.json` will define all of the servers and services you want to monitor. By default, the Monitoring Service will scan for .json formatted files in the `Monitors\` sub-folder. Each server should have it's own configuration file which makes it easy to work with many servers. The `appsettings.json` configuration also has some settings for limiting connection access via IP address, enabling encryption, enabling email/sms notifications and choosing between TCP and UDP for sending events. If you have a license key, this configuration is where you will put it.
+
+See [Monitoring Service Configuration](https://github.com/replaysMike/WallMonitor/wiki/Monitoring-Service-Configuration) for more details.
+
 ## Agent installation
 
 >### Windows
@@ -74,3 +85,9 @@ Installation methods will depend on your choice of operating system for each of 
 >```bash
 >sudo brew install wallmonitor-agent
 >```
+
+### Configuration
+
+The configuration file `appsettings.json` doesn't need as much configuration, however if you wish to restrict access by IP or are using encryption you will need to enable it in the configuration. The Monitoring Service will send it's configuration to the Agent so it knows what monitoring services should be enabled.
+
+See [Agent Configuration](https://github.com/replaysMike/WallMonitor/wiki/Agent-Configuration) for more details.
